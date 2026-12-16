@@ -51,31 +51,31 @@
 | 小红书 | 【2027校招】数据科学-目标策略 | 北京、上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203061.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 首都医科大学附属北京安定医院 | 2027电生理和无创脑刺激实验数据管理工程师（编外） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 首钢集团 | 财务数据分析师 | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200842.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 河南国有资本运营集团 | 河南资本投资公司-数据科技产业板块-数据分析师 | 郑州、成都 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1202888.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 河南国有资本运营集团 | 河南资本投资公司-数据科技产业板块-数据分析师 | 郑州、成都 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1202888.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 小鹏汽车 | 【27届校招】海外技术质量运营培训生 | 广州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 伊利 | 伊利2027届校招-人力数据分析培训生（总部） | 呼和浩特 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 伊利 | 伊利2027届校招-人力培训生（总部-数据分析） | 呼和浩特 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185149.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 华润三九 | SFE大数据建模分析师（专员Ⅲ） | 天津 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1183923.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 粤芯半导体 | 数据分析师 | 广州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186281.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中国平安 | 智能决策分析师岗 | 深圳 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1190384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 粤芯半导体 | 数据分析师 | 广州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186281.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 中国平安 | 智能决策分析师岗 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 核工业理化工程研究院 | 核理化院-数据分析与故障诊断岗(J31645) | 天津 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 核工业理化工程研究院 | 核理化院-数据分析与故障诊断岗(J31645) | 天津 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 河南省视博电子 | 数据分析师（官方ETC） | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 新华人寿保险股份有限公司金华中心支公司 | 数据分析岗（国有正式内勤编制） | 金华 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 法雷奥动力系统 | 2027校招-研发数字化工程师 | 南京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1177333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 法雷奥动力系统 | 2027校招-研发数字化工程师 | 南京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 剧星传媒 | 数据分析校招生 | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176374.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 成都交投龙湖物业服务 | 数据与信息化管理岗(交投龙湖) | 成都 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175111.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 商汤科技 | 【27届校招】大模型数据分析师 | 北京、上海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中国旅游集团 | 数据信息专业岗 | 海口 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 商汤科技 | 【27届校招】大模型数据分析师 | 北京、上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 中国旅游集团 | 数据信息专业岗 | 海口 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 中国证券报 | 研发人员 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 元气森林 | 校招-数据分析师 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166007.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 元气森林 | 校招-数据分析师 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166007.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 药明康德 | 业务数据分析专员(J25485) | 上海 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 绿源集团控股 | 服务运营师（数据分析）(J11361) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 吉利汽车集团 | 数智化岗 | 湘潭 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149513.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 吉利汽车集团 | 数智化岗 | 湘潭 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 中粮 | 数据管理岗 | 深圳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149611.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中国平安 | 数据分析师 | 深圳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1148309.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 高济医疗 | 管培生-商业分析方向（上海） | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1150562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 中国平安 | 数据分析师 | 深圳 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1148309.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 高济医疗 | 管培生-商业分析方向（上海） | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1150562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 
 ## 数据治理
 
@@ -86,17 +86,17 @@
 | 湖北省招标 | 技术专员 | 武汉 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中国电科发展战略研究中心 | 数据岗 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1184267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中国计量科学研究院 | 数据科学 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188096.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 华夏国际邮轮 | 数智化管培生 | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 华夏国际邮轮 | 数智化管培生 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 核工业理化工程研究院 | 核理化院-数据治理工程师(J31653) | 天津 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中国卫通集团 | 数智技术研发岗（大数据） | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1183215.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中国卫通集团 | 数智技术研发岗（大数据） | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182821.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 太保财险 | 淄博-数智研发岗（2027） | 淄博 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 联合汽车电子 | UAES2027_数据集成工程师（SH） | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1168845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 联合汽车电子 | UAES2027_数据集成工程师（SH） | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1168839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 太保财险 | 淄博-数智研发岗（2027） | 淄博 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 联合汽车电子 | UAES2027_数据集成工程师（SH） | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 联合汽车电子 | UAES2027_数据集成工程师（SH） | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中航通飞华南飞机工业 | 知识工程管理岗 | 珠海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中航通飞华南飞机工业 | 编研开发岗 | 珠海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 字节跳动 | AI数据策略模型运营 - TikTok | 上海、北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1147571.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 宁德时代 | 高级模型数据研发工程师 | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 字节跳动 | AI数据策略模型运营 - TikTok | 上海、北京 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1147571.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
+| 宁德时代 | 高级模型数据研发工程师 | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 
 ## 数据开发
 
@@ -106,20 +106,20 @@
 | 神州数码 | 数据开发(J24106) | 西安 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 道旅科技 | 数据开发运营 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 长春一汽国际招标 | 系统开发工程师 | 长春 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 蜜雪集团 | 2027届校招-数据开发方向(J13402) | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 盛虹控股集团 | 数智化工程师（校招） | 连云港 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 剧星传媒 | AI应用技术校招生 | 广州 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179348.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| DolphinDB | FDE管培生 | 杭州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157770.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 蜜雪集团 | 2027届校招-数据开发方向(J13402) | 郑州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 盛虹控股集团 | 数智化工程师（校招） | 连云港 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 剧星传媒 | AI应用技术校招生 | 广州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179348.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| DolphinDB | FDE管培生 | 杭州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157770.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 昭衍新药 | 数据工程师 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 五羊-本田摩托 | 大数据开发 | 广州 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1151278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 五羊-本田摩托 | 大数据开发 | 广州 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1151278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 
 ## 数据仓库
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 招商局集团 | 招商金科-数据开发工程师(J34549) | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
-| 元气森林 | 校招-数据仓库开发工程师 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165983.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
-| 元气森林 | 校招-数据仓库开发工程师 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
+| 元气森林 | 校招-数据仓库开发工程师 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165983.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
+| 元气森林 | 校招-数据仓库开发工程师 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
 
 ## 爬虫工程师
 
