@@ -1,8 +1,8 @@
 # 2027 数据校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的数据方向的校招岗位，共 66 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的校招岗位，共 56 个，每天自动更新。
 
-最近更新：2026-12-16（北京时间）
+最近更新：2026-12-17（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_data_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -32,20 +32,19 @@
 
 ## 目录
 
-- [数据分析师](#数据分析师)（31）
-- [数据治理](#数据治理)（16）
-- [数据开发](#数据开发)（10）
+- [数据分析师](#数据分析师)（25）
+- [数据治理](#数据治理)（14）
+- [数据开发](#数据开发)（9）
 - [数据仓库](#数据仓库)（3）
 - [爬虫工程师](#爬虫工程师)（2）
 - [数据采集](#数据采集)（1）
-- [数据架构师](#数据架构师)（1）
 - [其他](#其他)（2）
 
 ## 数据分析师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 美团 | 美团骑行商分 | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 康缘药业 | 数据分析研究员 | 连云港 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212880.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 小鹏汽车 | 【27届校招】海外质量运营培训生（数据分析） | 广州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 小鹏汽车 | 【27届校招】海外质量运营培训生（数据分析） | 广州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 小红书 | 【2027校招】数据科学-目标策略 | 北京、上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203061.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
@@ -69,13 +68,7 @@
 | 中国旅游集团 | 数据信息专业岗 | 海口 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 中国证券报 | 研发人员 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 元气森林 | 校招-数据分析师 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166007.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 药明康德 | 业务数据分析专员(J25485) | 上海 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 绿源集团控股 | 服务运营师（数据分析）(J11361) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 吉利汽车集团 | 数智化岗 | 湘潭 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149513.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 吉利汽车集团 | 数智化岗 | 湘潭 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中粮 | 数据管理岗 | 深圳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1149611.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中国平安 | 数据分析师 | 深圳 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1148309.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 高济医疗 | 管培生-商业分析方向（上海） | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1150562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 
 ## 数据治理
 
@@ -95,8 +88,6 @@
 | 联合汽车电子 | UAES2027_数据集成工程师（SH） | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中航通飞华南飞机工业 | 知识工程管理岗 | 珠海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 中航通飞华南飞机工业 | 编研开发岗 | 珠海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 字节跳动 | AI数据策略模型运营 - TikTok | 上海、北京 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1147571.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 宁德时代 | 高级模型数据研发工程师 | 上海 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1149877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 
 ## 数据开发
 
@@ -111,7 +102,6 @@
 | 剧星传媒 | AI应用技术校招生 | 广州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179348.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | DolphinDB | FDE管培生 | 杭州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157770.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 昭衍新药 | 数据工程师 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 五羊-本田摩托 | 大数据开发 | 广州 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1151278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 
 ## 数据仓库
 
@@ -133,12 +123,6 @@
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 中核科技发展 | 中核科技-数智化建设岗(J31663) | 天津 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
-
-## 数据架构师
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 长川科技 | 数据高级工程师（博士）（杭州） | 杭州 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1148456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84%E5%B8%88) |
 
 ## 其他
 
