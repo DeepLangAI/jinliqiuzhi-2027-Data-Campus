@@ -1,8 +1,8 @@
 # 2027 数据校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的数据方向的校招岗位，共 56 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的校招岗位，共 54 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_data_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,15 +28,15 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
 - [数据分析师](#数据分析师)（25）
 - [数据治理](#数据治理)（14）
-- [数据开发](#数据开发)（9）
+- [数据开发](#数据开发)（8）
 - [数据仓库](#数据仓库)（3）
-- [爬虫工程师](#爬虫工程师)（2）
+- [爬虫工程师](#爬虫工程师)（1）
 - [数据采集](#数据采集)（1）
 - [其他](#其他)（2）
 
@@ -101,7 +101,6 @@
 | 盛虹控股集团 | 数智化工程师（校招） | 连云港 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 剧星传媒 | AI应用技术校招生 | 广州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179348.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | DolphinDB | FDE管培生 | 杭州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157770.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 昭衍新药 | 数据工程师 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 
 ## 数据仓库
 
@@ -116,7 +115,6 @@
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 阶跃星辰 | 27届-数据采集工程师（爬虫方向） | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189991.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 小红书 | 【2027校招】Dots-采集工程 | 北京、上海、杭州 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1152153.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 数据采集
 
